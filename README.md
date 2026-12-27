@@ -1,5 +1,8 @@
+# Дневник NewLXP
 
-# 📚 Дневник успеваемости Newlxp
+Скрипт запрашивает успеваемость по дисциплинам через GraphQL. Основная логика находится в api.js.
+
+`#newlxp` `#graphql` `#дневник`
 
 <details>
 <summary><strong>🔍 Описание проекта</strong></summary>
@@ -130,5 +133,3 @@ node h.js
 MIT License © 2025 [A-K Project]
 
 </details>
-
-
